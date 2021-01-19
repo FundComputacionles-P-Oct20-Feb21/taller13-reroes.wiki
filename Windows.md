@@ -1,1 +1,2 @@
-Welcome to the taller13-reroes wiki!
+# Cuadro sinóptico de Windows
+
